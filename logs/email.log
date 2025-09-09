@@ -1,0 +1,101 @@
+2025-09-08 23:27:20 - TO: fatih@egenakliyat.com
+SUBJECT: Email Doğrulama - Ofis Sözlük
+BODY: Merhaba testuser,
+
+Email adresinizi doğrulamak için aşağıdaki linke tıklayın:
+http://localhost/fcan.tr/verify_email.php?token=be5c859f28694d39c9cb3e1535579efe792136cf24da830a9088bc2bd1136100
+
+Bu link 24 saat geçerlidir.
+
+Ofis Sözlük Ekibi
+--------------------------------------------------
+2025-09-08 23:47:04 - TO: fatih@egenakliyat.com
+SUBJECT: Email Doğrulama - Ofis Sözlük
+BODY: <!DOCTYPE html>
+<html>
+<head>
+    <meta charset='UTF-8'>
+    <title>Email Doğrulama</title>
+</head>
+<body style='font-family: Arial, sans-serif; line-height: 1.6; color: #333;'>
+    <div style='max-width: 600px; margin: 0 auto; padding: 20px;'>
+        <h2 style='color: #2c3e50;'>Merhaba test,</h2>
+        
+        <p>Ofis Sözlük platformuna hoş geldiniz! Hesabınızı aktifleştirmek için email adresinizi doğrulamanız gerekiyor.</p>
+        
+        <div style='text-align: center; margin: 30px 0;'>
+            <a href='http://localhost/fcan.tr/verify_email.php?token=445a5c7a0f3791ef42244a78cf936692f2856f3d396f78c81229b05df900b7b6' 
+               style='background-color: #3498db; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; display: inline-block; font-weight: bold;'>
+                📧 Email Adresimi Doğrula
+            </a>
+        </div>
+        
+        <p>Veya aşağıdaki linki tarayıcınıza kopyalayın:</p>
+        <p style='background-color: #f8f9fa; padding: 10px; border-radius: 3px; word-break: break-all;'>
+            <a href='http://localhost/fcan.tr/verify_email.php?token=445a5c7a0f3791ef42244a78cf936692f2856f3d396f78c81229b05df900b7b6'>http://localhost/fcan.tr/verify_email.php?token=445a5c7a0f3791ef42244a78cf936692f2856f3d396f78c81229b05df900b7b6</a>
+        </p>
+        
+        <div style='background-color: #fff3cd; border: 1px solid #ffeaa7; padding: 15px; border-radius: 5px; margin: 20px 0;'>
+            <strong>⚠️ Önemli:</strong> Bu link 24 saat geçerlidir. Süre dolduktan sonra yeni bir doğrulama linki talep etmeniz gerekecektir.
+        </div>
+        
+        <p>Bu işlemi siz yapmadıysanız, bu emaili görmezden gelebilirsiniz.</p>
+        
+        <hr style='border: none; border-top: 1px solid #eee; margin: 30px 0;'>
+        <p style='color: #7f8c8d; font-size: 0.9em;'>
+            Ofis Sözlük Ekibi<br>
+            <a href='http://localhost/fcan.tr'>http://localhost/fcan.tr</a>
+        </p>
+    </div>
+</body>
+</html>
+--------------------------------------------------
+2025-09-08 23:52:13 - TO: fatih@egenakliyat.com
+SUBJECT: Email Doğrulama - Ofis Sözlük
+BODY: <!DOCTYPE html>
+<html>
+<head>
+    <meta charset='UTF-8'>
+    <title>Email Doğrulama</title>
+</head>
+<body style='font-family: Arial, sans-serif; line-height: 1.6; color: #333;'>
+    <div style='max-width: 600px; margin: 0 auto; padding: 20px;'>
+        <h2 style='color: #2c3e50;'>Merhaba test,</h2>
+        
+        <p>Ofis Sözlük platformuna hoş geldiniz! Hesabınızı aktifleştirmek için email adresinizi doğrulamanız gerekiyor.</p>
+        
+        <div style='text-align: center; margin: 30px 0;'>
+            <a href='http://localhost/fcan.tr/verify_email.php?token=65ab53890102e58604ae6b7a227029a09bb5a0f6a853492be3149e8904884a7c' 
+               style='background-color: #3498db; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; display: inline-block; font-weight: bold;'>
+                📧 Email Adresimi Doğrula
+            </a>
+        </div>
+        
+        <p>Veya aşağıdaki linki tarayıcınıza kopyalayın:</p>
+        <p style='background-color: #f8f9fa; padding: 10px; border-radius: 3px; word-break: break-all;'>
+            <a href='http://localhost/fcan.tr/verify_email.php?token=65ab53890102e58604ae6b7a227029a09bb5a0f6a853492be3149e8904884a7c'>http://localhost/fcan.tr/verify_email.php?token=65ab53890102e58604ae6b7a227029a09bb5a0f6a853492be3149e8904884a7c</a>
+        </p>
+        
+        <div style='background-color: #fff3cd; border: 1px solid #ffeaa7; padding: 15px; border-radius: 5px; margin: 20px 0;'>
+            <strong>⚠️ Önemli:</strong> Bu link 24 saat geçerlidir. Süre dolduktan sonra yeni bir doğrulama linki talep etmeniz gerekecektir.
+        </div>
+        
+        <p>Bu işlemi siz yapmadıysanız, bu emaili görmezden gelebilirsiniz.</p>
+        
+        <hr style='border: none; border-top: 1px solid #eee; margin: 30px 0;'>
+        <p style='color: #7f8c8d; font-size: 0.9em;'>
+            Ofis Sözlük Ekibi<br>
+            <a href='http://localhost/fcan.tr'>http://localhost/fcan.tr</a>
+        </p>
+    </div>
+</body>
+</html>
+--------------------------------------------------
+2025-09-09 00:06:46 - TO: fatih@egenakliyat.com
+SUBJECT: Hesabınız Onaylandı - Ofis Sözlük
+BODY: Merhaba test,
+
+Hesabınız başarıyla onaylandı! Artık siteyi tam olarak kullanabilirsiniz.
+
+Ofis Sözlük Ekibi
+--------------------------------------------------
